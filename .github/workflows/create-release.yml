@@ -51,7 +51,7 @@ jobs:
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
           repository: webspam/wcc_lite_private
-          ref: a9113176a3df475a6ee3c2a311cc08ce564ed4ff
+          ref: 95ee27af083c65a873147d04c995cc7812a75b6f
           token: ${{ secrets.WCC_LITE_PRIVATE_TOKEN }}
           path: tools/wcc_lite
           lfs: true
